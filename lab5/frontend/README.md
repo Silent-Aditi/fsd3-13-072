@@ -17,3 +17,7 @@
    - add `@import "tailwindcss"`in index.css
 
    wehn js function return directly html contents , call componenet ,
+
+   it must return html 
+   must be close at the calling time 
+   it can be used anytime anywhere
